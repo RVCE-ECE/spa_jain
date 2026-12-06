@@ -58,6 +58,4 @@ A full worked example, including a cocotb test exercising an alternating
 pattern, a fixed-trip-count loop, a pseudo-random LFSR sequence, and a
 history-correlated pattern, is in `test/test.py`.
 
-## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
